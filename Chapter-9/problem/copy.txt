@@ -1,0 +1,5 @@
+this file will be copy in problem-8
+copy file name = this.txt
+save file name = copy.txt
+hope you guys are understand !
+okay
