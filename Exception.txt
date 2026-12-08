@@ -1,0 +1,45 @@
+
+Exception					Cause							Example
+
+ZeroDivisionError	--	Occurs when dividing by zero.						-- 	result = 10 / 0
+
+
+ValueError		--	Occurs when a function receives an argument of the
+				correct type but an invalid value.					--	int("abc") (cannot convert "abc" to an integer)
+
+TypeError		--	Occurs when an operation is performed on an object
+				of an inappropriate type.						--	"5" + 3 (cannot concatenate string and integer)
+
+IndexError		--	Occurs when trying to access an index that is out
+				of range in a sequence.							--	my_list = [1, 2, 3]; print(my_list[5]) (index 5 doesn't exist)
+
+
+KeyError		--	Occurs when trying to access a dictionary key that
+				doesn’t exist.								--	my_dict = {"a": 1}; print(my_dict["b"]) (key "b" doesn't exist)
+
+
+FileNotFoundError	--	Occurs when trying to open a file that doesn’t exist.			--	open("nonexistent_file.txt", "r")
+
+
+AttributeError		--	Occurs when trying to access an attribute or method 
+			--	that doesn’t exist.							--	my_string = "hello"; my_string.append("!") (strings don’t have append)
+
+NameError	Occurs when trying to use a variable or function that hasn’t been defined.	print(undefined_variable) (if undefined_variable is not defined)
+
+ImportError	Occurs when an imported module or name is not found.	import nonexistent_module
+
+IndentationError	Occurs when the code is not properly indented.	if True:\nprint("Hello") (missing indentation after if)
+
+SyntaxError	Occurs when the code has invalid syntax.	print("Hello" (missing closing parenthesis)
+
+KeyboardInterrupt	Occurs when the user interrupts the program (e.g., pressing Ctrl+C).	User presses Ctrl+C during program execution.
+
+OverflowError	Occurs when a calculation exceeds the maximum limit for a numeric type.	import math; math.exp(1000) (result too large for float)
+
+MemoryError	Occurs when the program runs out of memory.	Trying to create an extremely large list or object.
+StopIteration	Occurs when there are no more items to iterate over in an iterator.	next(iter([])) (no items left in the iterator)
+AssertionError	Occurs when an assert statement fails.	assert 1 == 2 (condition is False)
+RuntimeError	A generic error for issues that don’t fit into other categories.	Errors that occur during runtime but aren’t explicitly caught.
+IOError	Occurs when an input/output operation fails (e.g., reading/writing files).	open("file.txt", "r") (if the file is corrupted or inaccessible)
+PermissionError	Occurs when trying to perform an operation without the required permissions.	open("/root/file.txt", "w") (if you don’t have write permissions)
+TimeoutError	Occurs when a system function times out.	Network operations that take too long to complete.
